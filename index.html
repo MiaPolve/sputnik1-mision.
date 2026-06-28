@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal interactivo sobre Sputnik 1: el primer satélite artificial de la historia, su tecnología, historia y legado científico.">
+    <title>Sputnik 1 | El Albor de la Era Espacial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Space+Grotesk:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">📡</span>
+                <div class="logo-text">
+                    <span class="logo-title">SPUTNIK 1</span>
+                    <span class="logo-subtitle">TELEMETRÍA ORBITAL</span>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#que-fue">¿Qué fue?</a></li>
+                    <li><a href="#linea-tiempo">Línea de Tiempo</a></li>
+                    <li><a href="#tecnologia">Tecnología</a></li>
+                    <li><a href="#creadores">Creadores</a></li>
+                    <li><a href="#impacto">Impacto</a></li>
+                    <li><a href="#fuentes">Fuentes</a></li>
+                </ul>
+            </nav>
+            <button id="audio-toggle-btn" class="btn-primary glow-btn">
+                <span class="btn-icon">🔊</span> Señal Radio
+            </button>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="badge-status"><span class="pulse-dot"></span> 4 de Octubre de 1957 • Órbita Terrestre Baja</div>
+                <h1 class="hero-title">SPUTNIK 1</h1>
+                <p class="hero-tagline">El primer objeto fabricado por la humanidad en alcanzar la órbita de la Tierra y dar inicio a la Era Espacial.</p>
+                <div class="hero-actions">
+                    <a href="#linea-tiempo" class="btn-primary">Explorar Misión</a>
+                    <a href="#tecnologia" class="btn-secondary">Ver Anatomía 3D</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="orbit-container">
+                    <div class="earth-globe"></div>
+                    <div class="orbit-path">
+                        <div class="sputnik-satellite-graphic" title="Sputnik 1 en Órbita">
+                            <div class="satellite-body"></div>
+                            <div class="antenna a1"></div>
+                            <div class="antenna a2"></div>
+                            <div class="antenna a3"></div>
+                            <div class="antenna a4"></div>
+                            <div class="signal-waves"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Quick Stats Grid -->
+        <section class="telemetry-banner">
+            <div class="stat-card">
+                <span class="stat-label">DIÁMETRO</span>
+                <span class="stat-value">58 <small>cm</small></span>
+                <span class="stat-desc">Esfera de aleación de aluminio pulido</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">PESO TOTAL</span>
+                <span class="stat-value">83.6 <small>kg</small></span>
+                <span class="stat-desc">Instrumentos y baterías internas</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">DURACIÓN EN ÓRBITA</span>
+                <span class="stat-value">92 <small>días</small></span>
+                <span class="stat-desc">4 Oct 1957 – 4 Ene 1958</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">ÓRBITAS COMPLETADAS</span>
+                <span class="stat-value">1,440+</span>
+                <span class="stat-desc">Alrededor del planeta Tierra</span>
+            </div>
+        </div>
+        </section>
+
+        <!-- Main Wireframe Content Layout (2 Columns Grid) -->
+        <div class="content-layout-wrapper">
+            <!-- Left Column: Primary Narrative -->
+            <div class="left-column">
+                
+                <!-- Sección: ¿Qué fue Sputnik 1? -->
+                <section id="que-fue" class="card-section">
+                    <div class="section-header">
+                        <h2>¿Qué fue Sputnik 1?</h2>
+                        <span class="section-tag">INFORMACIÓN GENERAL</span>
+                    </div>
+                    <div class="card-body grid-2col">
+                        <div class="text-content">
+                            <p><strong>Sputnik 1</strong> (en ruso: Спутник-1, que significa "Compañero de viaje" o "Satélite") fue el primer satélite artificial en la historia de la humanidad. Fue puesto en órbita por la Unión Soviética el <strong>4 de octubre de 1957</strong> desde el cosmódromo de Baikonur (en el actual Kazajistán).</p>
+                            <p>Este hito tecnológico cambió el curso de la ciencia mundial y demostró por primera vez que era posible colocar un objeto artificial alrededor de la Tierra, emitiendo pulsos de radio constantes en 20.005 y 40.002 MHz que podían ser captados por radioaficionados en todo el planeta.</p>
+                        </div>
+                        <div class="image-box">
+                            <div class="graphic-placeholder sputnik-model-card">
+                                <div class="icon-orbital">🛸</div>
+                                <h4>Esfera Pulida de Aluminio</h4>
+                                <p>Diseñada para reflejar la luz solar y proteger los sensores de temperatura del espacio exterior.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección: Línea de Tiempo Interactiva -->
+                <section id="linea-tiempo" class="card-section">
+                    <div class="section-header">
+                        <h2>Línea de Tiempo de la Misión</h2>
+                        <span class="section-tag">HAZ CLIC EN CADA HITO PARA VER DETALLES</span>
+                    </div>
+                    <div class="timeline-container" id="timeline-events-container">
+                        <!-- Generado dinámicamente con JS -->
+                    </div>
+                </section>
+
+                <!-- Sección: Composición y Características -->
+                <section id="tecnologia" class="card-section">
+                    <div class="section-header">
+                        <h2>Composición y Características</h2>
+                        <span class="section-tag">ANATOMÍA DEL SATÉLITE</span>
+                    </div>
+                    <div class="anatomy-interactive-wrapper">
+                        <div class="anatomy-hotspots-container">
+                            <div class="satellite-diagram">
+                                <div class="hotspot" style="top: 20%; left: 30%;" data-component="antenas">1</div>
+                                <div class="hotspot" style="top: 50%; left: 50%;" data-component="cubierta">2</div>
+                                <div class="hotspot" style="top: 65%; left: 45%;" data-component="transmisor">3</div>
+                                <div class="hotspot" style="top: 40%; left: 60%;" data-component="baterias">4</div>
+                            </div>
+                        </div>
+                        <div class="anatomy-details-panel" id="anatomy-details">
+                            <h3 id="component-title">Selecciona un componente</h3>
+                            <p id="component-desc">Haz clic en los puntos numerados sobre el gráfico interactivo para inspeccionar los sensores, transmisores y la cubierta de Sputnik 1.</p>
+                            <div id="component-specs" class="specs-grid"></div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Right Column: Context, Creators & Impact -->
+            <div class="right-column">
+                
+                <!-- Sección: ¿Quiénes lo hicieron? -->
+                <section id="creadores" class="card-section">
+                    <div class="section-header">
+                        <h2>¿Quiénes lo hicieron?</h2>
+                        <span class="section-tag">EQUIPO DE INGENIERÍA</span>
+                    </div>
+                    <div class="creator-card">
+                        <div class="creator-avatar">👨‍🚀</div>
+                        <div class="creator-info">
+                            <h3>Serguéi Koroliov</h3>
+                            <span class="creator-role">Ingeniero Aeroespacial / Diseñador Jefe</span>
+                            <p>Considerado el cerebro y principal impulsor del programa espacial soviético. Koroliov lideró el desarrollo en secreto para mantener la ventaja tecnológica.</p>
+                        </div>
+                    </div>
+                    <div class="rocket-card">
+                        <div class="rocket-icon">🚀</div>
+                        <div class="rocket-info">
+                            <h3>Cohete Lector R-7 Semyorka</h3>
+                            <p>El satélite fue puesto en órbita usando una versión modificada del R-7, el primer misil balístico intercontinental del mundo.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección: ¿Por qué fue importante? (3 Puntos Clave) -->
+                <section class="card-section">
+                    <div class="section-header">
+                        <h2>¿Por qué fue importante?</h2>
+                        <span class="section-tag">3 PUNTOS CLAVE</span>
+                    </div>
+                    <div class="key-points-grid">
+                        <div class="point-card">
+                            <div class="point-number">01</div>
+                            <h4>Demostración Técnica</h4>
+                            <p>Demostró la viabilidad real de lanzar objetos a la órbita terrestre y estudiar la densidad de la atmósfera superior.</p>
+                        </div>
+                        <div class="point-card">
+                            <div class="point-number">02</div>
+                            <h4>Impacto Científico</h4>
+                            <p>Proporcionó los primeros datos reales sobre la propagación de ondas de radio en la ionosfera terrestre.</p>
+                        </div>
+                        <div class="point-card">
+                            <div class="point-number">03</div>
+                            <h4>Catalizador Global</h4>
+                            <p>Impulsó de forma directa la creación de la <strong>NASA</strong> en 1958 y aceleró la investigación científica global.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Sección: Impacto Histórico -->
+                <section id="impacto" class="card-section">
+                    <div class="section-header">
+                        <h2>Impacto Científico e Histórico</h2>
+                        <span class="section-tag">CONSECUENCIAS A LARGO PLAZO</span>
+                    </div>
+                    <ul class="impact-list">
+                        <li><strong>Revolución en la Educación:</strong> Provocó un aumento masivo de inversiones en la enseñanza de matemáticas, física y ciencias.</li>
+                        <li><strong>Fundación de la NASA:</strong> En 1958, Estados Unidos organizó su programa civil creando la Agencia Nacional de Aeronáutica y el Espacio.</li>
+                        <li><strong>92 Días de Misión:</strong> Orbitó la Tierra 1,440 veces antes de desintegrarse de forma segura al reingresar en la atmósfera el 4 de enero de 1958.</li>
+                        <li><strong>Legado Eterno:</strong> Marcó el comienzo de los satélites de telecomunicaciones, GPS y observación meteorológica actual.</li>
+                    </ul>
+                </section>
+
+                <!-- Sección: Fuentes Confiables -->
+                <section id="fuentes" class="card-section">
+                    <div class="section-header">
+                        <h2>Fuentes para Profundizar</h2>
+                        <span class="section-tag">DOCUMENTACIÓN OFICIAL</span>
+                    </div>
+                    <div class="sources-grid">
+                        <a href="https://www.nasa.gov/history/sputnik//index.html" target="_blank" rel="noopener" class="source-link-card">
+                            <span class="source-icon">🏛️</span>
+                            <div class="source-text">
+                                <strong>NASA History</strong>
+                                <span>Sputnik 1 Archivos Oficiales</span>
+                            </div>
+                        </a>
+                        <a href="https://www.britannica.com/technology/Sputnik" target="_blank" rel="noopener" class="source-link-card">
+                            <span class="source-icon">📚</span>
+                            <div class="source-text">
+                                <strong>Britannica</strong>
+                                <span>Enciclopedia Tecnológica</span>
+                            </div>
+                        </a>
+                        <a href="https://history.state.gov/milestones/1953-1960/sputnik" target="_blank" rel="noopener" class="source-link-card">
+                            <span class="source-icon">📜</span>
+                            <div class="source-text">
+                                <strong>US Department of State</strong>
+                                <span>Hitos Históricos 1953-1960</span>
+                            </div>
+                        </a>
+                        <a href="https://education.nationalgeographic.org/resource/ussr-launches-sputnik/" target="_blank" rel="noopener" class="source-link-card">
+                            <span class="source-icon">🌍</span>
+                            <div class="source-text">
+                                <strong>National Geographic</strong>
+                                <span>Recursos Educativos</span>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Window for Interactive Details -->
+    <div id="info-modal" class="modal-overlay hidden" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <button id="modal-close-btn" class="modal-close" aria-label="Cerrar modal">&times;</button>
+            <div class="modal-header">
+                <span id="modal-badge" class="badge">HITO HISTÓRICO</span>
+                <h3 id="modal-title">Título del Evento</h3>
+            </div>
+            <div class="modal-body">
+                <div id="modal-image-container" class="modal-img-wrapper"></div>
+                <p id="modal-description">Descripción detallada del hito histórico...</p>
+                <blockquote id="modal-quote" class="primary-quote">
+                    <p id="quote-text">"El bip-bip del Sputnik resonó en todo el mundo..."</p>
+                    <cite id="quote-author">— Registro Histórico</cite>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Telemetry Controls Footer Float -->
+    <div class="telemetry-audio-bar">
+        <div class="audio-status-info">
+            <span class="beacon-icon">📻</span>
+            <div class="audio-text">
+                <span class="sound-title">SEÑAL DE RADIO SPUTNIK 1 (20.005 MHz)</span>
+                <span id="sound-status-desc" class="sound-sub">Haz clic en reproducir para simular el sonido transmitido desde el espacio</span>
+            </div>
+        </div>
+        <button id="play-sound-bar-btn" class="btn-play-audio">▶ Reproducir Bip-Bip</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Proyecto Histórico Sputnik 1. Desarrollado con HTML5, CSS3 y JavaScript Nativo.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
